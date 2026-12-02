@@ -1,0 +1,26 @@
+class Solution {
+public:
+    int subarraySum(vector<int>& nums, int k) {
+        unordered_map<int, int> m;
+
+        m[0] = 1;
+        int prefix  = 0;
+        int total  = 0;
+
+        for (int i = 0; i < nums.size(); i++) 
+        {
+            prefix  += nums[i];
+            
+            int target = prefix  - k;
+            if (m.count(target)) 
+            {
+                total  += m[target];
+            }
+            
+            m[prefix]++;
+        }
+        
+        return total;
+
+    }
+};
