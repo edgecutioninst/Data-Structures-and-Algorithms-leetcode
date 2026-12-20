@@ -1,43 +1,36 @@
 class Solution {
 public:
 
-    void dfs(int row, int col, vector<vector<char>> &grid , vector<vector<int>> &vis) 
+    void dfs(int r, int c, int n, int m, vector<vector<int>>& vis,vector<vector<char>>& grid)
     {
-        int n = grid.size();
-        int m = grid[0].size();
+        if(r < 0 || c < 0 || r>=n || c>=m || vis[r][c] == 1 || grid[r][c] == '0')
+        return;
 
-        if (
-            row < 0 || col < 0 || row >= n || col >= m 
-            || grid[row][col] == '0' || vis[row][col] == 1
-        )   return;
+        vis[r][c] = 1;
 
-        vis[row][col] = 1;
-
-        dfs(row - 1, col, grid, vis); 
-        dfs(row + 1, col, grid, vis); 
-        dfs(row, col - 1, grid, vis); 
-        dfs(row, col + 1, grid, vis); 
+        dfs(r-1,c,n,m,vis,grid);
+        dfs(r,c-1,n,m,vis,grid);
+        dfs(r+1,c,n,m,vis,grid);
+        dfs(r,c+1,n,m,vis,grid);
     }
 
     int numIslands(vector<vector<char>>& grid) {
         int n = grid.size();
         int m = grid[0].size();
-        
-        vector<vector<int>> visited(n, vector<int>(m, 0)); 
+
         int count = 0;
 
-        for(int row = 0; row < n; row++)
+        vector<vector<int>> vis(n, vector<int>(m,0));
+
+        for(int i = 0; i < n; i++)
+        for(int j = 0; j < m; j++)
         {
-            for(int col = 0; col < m; col++)
+            if(grid[i][j] == '1' && vis[i][j] == 0)
             {
-                if(!visited[row][col] && grid[row][col] == '1') 
-                {
-                    count++; 
-                    dfs(row, col, grid, visited); 
-                }
+                count += 1;
+                dfs(i,j,n,m,vis,grid);
             }
         }
-
         return count;
     }
 };
