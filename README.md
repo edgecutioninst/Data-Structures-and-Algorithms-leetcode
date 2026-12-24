@@ -277,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1046-last-stone-weight](https://github.com/edgecutioninst/Data-Structures-and-Algorithms-leetcode/tree/master/1046-last-stone-weight) |
 | [1584-min-cost-to-connect-all-points](https://github.com/edgecutioninst/Data-Structures-and-Algorithms-leetcode/tree/master/1584-min-cost-to-connect-all-points) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/edgecutioninst/Data-Structures-and-Algorithms-leetcode/tree/master/1752-check-if-array-is-sorted-and-rotated) |
+| [3005-count-elements-with-maximum-frequency](https://github.com/edgecutioninst/Data-Structures-and-Algorithms-leetcode/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -352,6 +353,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0763-partition-labels](https://github.com/edgecutioninst/Data-Structures-and-Algorithms-leetcode/tree/master/0763-partition-labels) |
 | [0981-time-based-key-value-store](https://github.com/edgecutioninst/Data-Structures-and-Algorithms-leetcode/tree/master/0981-time-based-key-value-store) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/edgecutioninst/Data-Structures-and-Algorithms-leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [3005-count-elements-with-maximum-frequency](https://github.com/edgecutioninst/Data-Structures-and-Algorithms-leetcode/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Two Pointers
 |  |
 | ------- |
@@ -521,6 +523,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/edgecutioninst/Data-Structures-and-Algorithms-leetcode/tree/master/0169-majority-element) |
 | [0383-ransom-note](https://github.com/edgecutioninst/Data-Structures-and-Algorithms-leetcode/tree/master/0383-ransom-note) |
 | [0621-task-scheduler](https://github.com/edgecutioninst/Data-Structures-and-Algorithms-leetcode/tree/master/0621-task-scheduler) |
+| [3005-count-elements-with-maximum-frequency](https://github.com/edgecutioninst/Data-Structures-and-Algorithms-leetcode/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Sliding Window
 |  |
 | ------- |
