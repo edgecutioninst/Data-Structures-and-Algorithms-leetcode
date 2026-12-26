@@ -10,19 +10,18 @@ public:
 
         while(end < s.size() && start < s.size())
         {
-            m[s[end]] = true;
-
-            int size = end - start + 1;
-            maxSize = max(maxSize, size);
-
-            end++;
-
             while(m.find(s[end]) != m.end())
             {
                 m.erase(s[start]);
                 start ++;
             }
 
+            m[s[end]] = true;
+
+            int size = end - start + 1;
+            maxSize = max(maxSize, size);
+
+            end++;
         }
         return maxSize;
     }
