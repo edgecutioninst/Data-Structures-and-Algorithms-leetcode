@@ -30,6 +30,7 @@ public:
     }
 
     bool isBalanced(TreeNode* root) {
-        return checkHeight(root) != -1;
+        int res = checkHeight(root);
+        return res == -1 ? 0 : 1;
     }
 };
