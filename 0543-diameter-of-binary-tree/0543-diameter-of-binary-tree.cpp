@@ -16,17 +16,19 @@ public:
     {
         if(!root) return 0;
 
-        int left = dfs(root->left, dia);
-        int right = dfs(root->right, dia);
+        int left = 0,right = 0;
+
+        left = dfs(root->left,dia);
+        right = dfs(root->right,dia);
 
         dia = max(dia, left + right);
 
-        return max( 1 + left , 1 + right);
+        return max(1 + left, 1 + right);
     }
 
     int diameterOfBinaryTree(TreeNode* root) {
         int dia = 0;
-        dfs(root, dia);
+        dfs(root,dia);
         return dia;
     }
 };
