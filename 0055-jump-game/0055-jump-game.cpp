@@ -6,8 +6,6 @@ public:
 
         for(int i = 0; i < nums.size(); i++)
         {
-            if(farthest >= nums.size() - 1) return true;
-
             if(i > farthest) return false;
 
             int dist = i + nums[i];
