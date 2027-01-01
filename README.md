@@ -231,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/edgecutioninst/Data-Structures-and-Algorithms-leetcode/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/edgecutioninst/Data-Structures-and-Algorithms-leetcode/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/edgecutioninst/Data-Structures-and-Algorithms-leetcode/tree/master/0049-group-anagrams) |
+| [0051-n-queens](https://github.com/edgecutioninst/Data-Structures-and-Algorithms-leetcode/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/edgecutioninst/Data-Structures-and-Algorithms-leetcode/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/edgecutioninst/Data-Structures-and-Algorithms-leetcode/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/edgecutioninst/Data-Structures-and-Algorithms-leetcode/tree/master/0056-merge-intervals) |
@@ -517,6 +518,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/edgecutioninst/Data-Structures-and-Algorithms-leetcode/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/edgecutioninst/Data-Structures-and-Algorithms-leetcode/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/edgecutioninst/Data-Structures-and-Algorithms-leetcode/tree/master/0046-permutations) |
+| [0051-n-queens](https://github.com/edgecutioninst/Data-Structures-and-Algorithms-leetcode/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/edgecutioninst/Data-Structures-and-Algorithms-leetcode/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/edgecutioninst/Data-Structures-and-Algorithms-leetcode/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/edgecutioninst/Data-Structures-and-Algorithms-leetcode/tree/master/0090-subsets-ii) |
@@ -634,4 +636,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/edgecutioninst/Data-Structures-and-Algorithms-leetcode/tree/master/0056-merge-intervals) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/edgecutioninst/Data-Structures-and-Algorithms-leetcode/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
